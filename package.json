@@ -1,0 +1,11 @@
+{
+  "name": "rdedupe",
+  "version": "0.1.0",
+  "description": "Group near-duplicate model responses into similarity buckets from JSONL input.",
+  "type": "module",
+  "author": "vasnevklemeni1987z",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
